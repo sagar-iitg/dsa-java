@@ -4,7 +4,6 @@ import java.util.ArrayList;
 
 public class StackUsingArrayList {
 
-
     static class Stack{
 
      static ArrayList<Integer> list=new ArrayList<>();
@@ -53,6 +52,8 @@ public class StackUsingArrayList {
 
 
     }
+
+
     public static void main(String[] args) {
         
         Stack s=new Stack();
