@@ -1,0 +1,63 @@
+"Write a function that calculates the shipping cost for an order. The rule: $5 base, plus $1 per kg."
+
+- "Express shipping doubles the cost."
+- "Prime members get free standard shipping, but still pay for express."
+
+
+if expressShipping =2*cost
+
+nirmal Price=10
+expresShipping=20
+--10=10
+
+
+enum SHIPPING{
+
+    STANDARD_SHIPPING,EXPRESS_SHIPPING;
+}
+
+enum Members{
+    PRIME_MEMBERS,NORMAL_MEMBERS;
+}
+
+//abstarct SHIPPING -- implementation
+
+interface
+
+class Order{
+
+    int orderId,
+    Role role;
+}
+
+
+standard_shipoping && prime_memebers== free
+stndarsshipping && normalPerson=c;
+EXPRESS_SHIPPING && PRIME_MEMBERS=2*c;
+EXPRESS_SHIPPING && NORMAL_MEMBERS=2*c;
+
+
+int shippingCost(Order order){
+
+
+    int basePrice=5;
+    int weight=order.getWeight();
+
+     int cost= basePrice+weight*1;
+    //calculateCostBasedOnMembersShipping(shipping,members);
+
+    //SHIPPING.STANDARD_SHIPPING ==orders.getUserID().getShipping()
+
+    if(standard_shipoping && prime_memeber){
+        return 0;
+    }else if(stndarsshipping && normalmembers){
+        return cost;
+    }
+    else if(EXPRESS_SHIPPING && PRIME_MEMBERS)
+    return 2*cost;
+    else if(EXPRESS_SHIPPING && NORMAL_MEMBERS) return 2*cost;
+
+
+
+
+}

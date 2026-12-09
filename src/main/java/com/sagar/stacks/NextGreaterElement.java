@@ -7,7 +7,8 @@ import java.util.Deque;
 public class NextGreaterElement {
 
     public static void main(String[] args) {
-        int[] arr={8,6,7,4,9,10,8,12}; //{9,7,9,9,12,12,-1}
+       // int[] arr={8,6,7,4,9,10,8,12}; //{9,7,9,9,12,12,-1}
+        int[] arr={4,3,2,1}; //{9,7,9,9,12,12,-1}
         int[] res=solve(arr);
         System.out.println(Arrays.toString(res));
     }

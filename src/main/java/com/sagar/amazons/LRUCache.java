@@ -42,7 +42,8 @@ public class LRUCache {
     {
         if(capacity==0) return;
         Node node = cacheMap.get(key);
-        //means key already exist in cacheMap -- only need to updateValue and add in the lastPosition that node
+        //means key already exist in cacheMap -- only need to updateValue and add in the
+        // lastPosition that node
         if(node!=null){
             node.value=value;
             removeNode(node);
